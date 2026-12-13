@@ -1,0 +1,6 @@
+scenario,inverter,should_be_found,found,passed,event_kinds,detected_start,detected_end,planted_kwh,detected_kwh
+A: 70% for 2 days,zBIq5rxdHJRwDNY,True,True,True,"chronic, drop",2020-05-24 07:45:00,2020-05-26 17:00:00,4495,5920
+B: off for 3 hours,zBIq5rxdHJRwDNY,True,True,True,drop,2020-06-03 11:00:00,2020-06-03 13:45:00,3081,3074
+C: 90% for a week,zBIq5rxdHJRwDNY,True,True,True,chronic,2020-05-28 07:45:00,2020-06-03 17:00:00,4410,4779
+D: 80% for 1 hour,zBIq5rxdHJRwDNY,False,False,True,,,,76,0
+E: 97% for the whole month,zBIq5rxdHJRwDNY,False,True,False,chronic,2020-05-24 07:45:00,2020-05-29 16:30:00,6384,3512

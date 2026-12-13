@@ -1,0 +1,1075 @@
+plant,inverter,anomaly_type,start,end,samples,detail
+1,ALL,generation_without_weather,2020-06-03 14:00:00,2020-06-03 14:00:00,1,
+1,1BY6WEcLGh8j5v7,zero_in_sun,2020-06-07 12:30:00,2020-06-07 13:30:00,5,max inverters at zero together: 6
+1,1BY6WEcLGh8j5v7,zero_in_sun,2020-06-07 14:15:00,2020-06-07 14:30:00,2,max inverters at zero together: 2
+1,1BY6WEcLGh8j5v7,zero_in_sun,2020-06-14 11:15:00,2020-06-14 14:00:00,12,max inverters at zero together: 2
+1,McdE0feGgRqW7Ca,zero_in_sun,2020-06-07 13:00:00,2020-06-07 13:30:00,3,max inverters at zero together: 6
+1,bvBOhCH3iADSZry,zero_in_sun,2020-06-07 12:15:00,2020-06-07 13:30:00,6,max inverters at zero together: 6
+1,bvBOhCH3iADSZry,zero_in_sun,2020-06-07 14:15:00,2020-06-07 14:30:00,2,max inverters at zero together: 2
+1,bvBOhCH3iADSZry,zero_in_sun,2020-06-14 11:15:00,2020-06-14 14:00:00,12,max inverters at zero together: 2
+1,ih0vzX44oOqAx2f,zero_in_sun,2020-05-25 10:15:00,2020-05-25 10:15:00,1,max inverters at zero together: 1
+1,sjndEbLyjtCKgGv,zero_in_sun,2020-06-07 13:00:00,2020-06-07 13:30:00,3,max inverters at zero together: 6
+1,wCURE6d3bPkepu2,zero_in_sun,2020-06-07 12:30:00,2020-06-07 13:30:00,5,max inverters at zero together: 6
+1,z9Y9gH1T5YWrNuG,zero_in_sun,2020-06-07 12:30:00,2020-06-07 13:45:00,6,max inverters at zero together: 6
+1,z9Y9gH1T5YWrNuG,zero_in_sun,2020-06-09 10:00:00,2020-06-09 10:00:00,1,max inverters at zero together: 1
+1,zBIq5rxdHJRwDNY,zero_in_sun,2020-05-24 15:15:00,2020-05-24 15:15:00,1,max inverters at zero together: 1
+1,zBIq5rxdHJRwDNY,zero_in_sun,2020-06-16 12:30:00,2020-06-16 12:45:00,2,max inverters at zero together: 1
+1,zVJPv84UY57bAof,zero_in_sun,2020-05-15 09:15:00,2020-05-15 09:15:00,1,max inverters at zero together: 1
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-05-15 10:15:00,2020-05-15 12:30:00,10,max inverters at zero together: 8
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-05-15 13:15:00,2020-05-15 14:45:00,7,max inverters at zero together: 7
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-05-16 10:45:00,2020-05-16 12:00:00,6,max inverters at zero together: 8
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-05-17 12:45:00,2020-05-17 13:15:00,3,max inverters at zero together: 5
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-05-19 10:45:00,2020-05-19 14:30:00,16,max inverters at zero together: 9
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-05-24 10:30:00,2020-05-24 14:00:00,15,max inverters at zero together: 10
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-05-28 10:15:00,2020-05-28 14:45:00,19,max inverters at zero together: 8
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-07 15:15:00,2020-06-07 15:15:00,1,max inverters at zero together: 15
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-12 13:30:00,2020-06-12 13:30:00,1,max inverters at zero together: 5
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-13 10:30:00,2020-06-13 10:45:00,2,max inverters at zero together: 22
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-14 09:30:00,2020-06-14 14:15:00,20,max inverters at zero together: 10
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-15 09:00:00,2020-06-15 11:15:00,10,max inverters at zero together: 10
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-15 11:45:00,2020-06-15 12:45:00,5,max inverters at zero together: 10
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-16 11:45:00,2020-06-16 12:00:00,2,max inverters at zero together: 4
+2,4UPUqMRk7TRMgml,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-15 09:45:00,2020-05-15 14:30:00,20,max inverters at zero together: 8
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-16 11:45:00,2020-05-16 13:45:00,9,max inverters at zero together: 8
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-16 14:30:00,2020-05-16 14:30:00,1,max inverters at zero together: 3
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-17 11:00:00,2020-05-17 11:15:00,2,max inverters at zero together: 7
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-17 14:00:00,2020-05-17 14:15:00,2,max inverters at zero together: 5
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-18 11:15:00,2020-05-18 14:15:00,13,max inverters at zero together: 8
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-20 10:15:00,2020-05-20 14:45:00,19,max inverters at zero together: 9
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-21 07:45:00,2020-05-21 09:15:00,7,max inverters at zero together: 1
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-21 09:45:00,2020-05-21 09:45:00,1,max inverters at zero together: 5
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-22 09:45:00,2020-05-22 14:30:00,20,max inverters at zero together: 8
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-23 13:00:00,2020-05-23 13:00:00,1,max inverters at zero together: 8
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-23 14:00:00,2020-05-23 14:00:00,1,max inverters at zero together: 6
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-23 15:00:00,2020-05-23 16:15:00,6,max inverters at zero together: 1
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-24 10:30:00,2020-05-24 10:45:00,2,max inverters at zero together: 8
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-24 11:15:00,2020-05-24 13:45:00,11,max inverters at zero together: 10
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-24 14:30:00,2020-05-24 14:30:00,1,max inverters at zero together: 4
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-26 11:30:00,2020-05-26 16:45:00,22,max inverters at zero together: 5
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-27 07:45:00,2020-05-27 15:00:00,30,max inverters at zero together: 10
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-05-29 09:30:00,2020-05-29 12:15:00,12,max inverters at zero together: 7
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-02 11:30:00,2020-06-02 12:30:00,5,max inverters at zero together: 22
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-02 13:00:00,2020-06-02 14:00:00,5,max inverters at zero together: 9
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-02 14:30:00,2020-06-02 14:45:00,2,max inverters at zero together: 8
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-03 14:15:00,2020-06-03 14:15:00,1,max inverters at zero together: 8
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-03 15:00:00,2020-06-03 15:00:00,1,max inverters at zero together: 8
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-04 10:00:00,2020-06-04 10:15:00,2,max inverters at zero together: 8
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-07 09:30:00,2020-06-07 15:15:00,24,max inverters at zero together: 15
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-09 09:45:00,2020-06-09 12:15:00,11,max inverters at zero together: 10
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-09 12:45:00,2020-06-09 13:00:00,2,max inverters at zero together: 9
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,81aHJ1q11NBPMrL,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,9kRcWv60rDACzjR,zero_in_sun,2020-05-20 10:30:00,2020-05-20 14:30:00,17,max inverters at zero together: 9
+2,9kRcWv60rDACzjR,zero_in_sun,2020-05-22 09:15:00,2020-05-22 14:15:00,21,max inverters at zero together: 8
+2,9kRcWv60rDACzjR,zero_in_sun,2020-05-23 10:30:00,2020-05-23 14:00:00,15,max inverters at zero together: 8
+2,9kRcWv60rDACzjR,zero_in_sun,2020-05-27 09:30:00,2020-05-27 15:00:00,23,max inverters at zero together: 10
+2,9kRcWv60rDACzjR,zero_in_sun,2020-05-29 11:00:00,2020-05-29 11:45:00,4,max inverters at zero together: 7
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-03 11:15:00,2020-06-03 12:30:00,6,max inverters at zero together: 10
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-04 10:00:00,2020-06-04 10:30:00,3,max inverters at zero together: 8
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-04 11:00:00,2020-06-04 13:30:00,11,max inverters at zero together: 10
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-05 10:00:00,2020-06-05 13:30:00,15,max inverters at zero together: 9
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-07 09:45:00,2020-06-07 14:45:00,21,max inverters at zero together: 10
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-07 15:15:00,2020-06-07 15:15:00,1,max inverters at zero together: 15
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-08 10:30:00,2020-06-08 15:00:00,19,max inverters at zero together: 9
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-09 10:15:00,2020-06-09 14:00:00,16,max inverters at zero together: 10
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-10 11:15:00,2020-06-10 13:15:00,9,max inverters at zero together: 22
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-13 10:30:00,2020-06-13 10:45:00,2,max inverters at zero together: 22
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-13 11:15:00,2020-06-13 13:30:00,10,max inverters at zero together: 10
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-13 14:00:00,2020-06-13 14:45:00,4,max inverters at zero together: 6
+2,9kRcWv60rDACzjR,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-15 09:45:00,2020-05-15 12:45:00,13,max inverters at zero together: 8
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-15 13:15:00,2020-05-15 13:15:00,1,max inverters at zero together: 7
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-15 13:45:00,2020-05-15 13:45:00,1,max inverters at zero together: 7
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-16 10:00:00,2020-05-16 10:30:00,3,max inverters at zero together: 6
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-17 09:45:00,2020-05-17 11:15:00,7,max inverters at zero together: 7
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-18 09:45:00,2020-05-18 10:15:00,3,max inverters at zero together: 5
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-18 11:15:00,2020-05-18 14:30:00,14,max inverters at zero together: 8
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-19 10:45:00,2020-05-19 13:30:00,12,max inverters at zero together: 9
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-21 09:30:00,2020-05-21 09:45:00,2,max inverters at zero together: 5
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-21 10:15:00,2020-05-21 11:00:00,4,max inverters at zero together: 10
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-22 09:00:00,2020-05-22 13:30:00,19,max inverters at zero together: 8
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-23 10:45:00,2020-05-23 13:45:00,13,max inverters at zero together: 8
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-24 09:45:00,2020-05-24 13:45:00,17,max inverters at zero together: 10
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-25 09:45:00,2020-05-25 10:00:00,2,max inverters at zero together: 2
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-28 13:45:00,2020-05-28 14:00:00,2,max inverters at zero together: 8
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-29 09:30:00,2020-05-29 12:30:00,13,max inverters at zero together: 7
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-30 11:00:00,2020-05-30 11:45:00,4,max inverters at zero together: 6
+2,Et9kgGMDl729KT4,zero_in_sun,2020-05-30 12:30:00,2020-05-30 12:45:00,2,max inverters at zero together: 6
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-02 13:00:00,2020-06-02 13:30:00,3,max inverters at zero together: 9
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-03 11:00:00,2020-06-03 12:30:00,7,max inverters at zero together: 10
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-04 10:00:00,2020-06-04 10:30:00,3,max inverters at zero together: 8
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-04 11:00:00,2020-06-04 13:30:00,11,max inverters at zero together: 10
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-05 09:30:00,2020-06-05 12:45:00,14,max inverters at zero together: 9
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-05 13:30:00,2020-06-05 13:30:00,1,max inverters at zero together: 7
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-06 09:00:00,2020-06-06 14:00:00,21,max inverters at zero together: 10
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-07 09:30:00,2020-06-07 14:00:00,19,max inverters at zero together: 10
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-07 15:15:00,2020-06-07 15:15:00,1,max inverters at zero together: 15
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-08 09:30:00,2020-06-08 14:15:00,20,max inverters at zero together: 9
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-09 09:45:00,2020-06-09 11:30:00,8,max inverters at zero together: 10
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-09 12:45:00,2020-06-09 13:45:00,5,max inverters at zero together: 9
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-10 09:45:00,2020-06-10 11:30:00,8,max inverters at zero together: 22
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-10 12:00:00,2020-06-10 12:45:00,4,max inverters at zero together: 10
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-12 13:30:00,2020-06-12 13:30:00,1,max inverters at zero together: 5
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-13 10:30:00,2020-06-13 10:45:00,2,max inverters at zero together: 22
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-14 09:30:00,2020-06-14 14:00:00,19,max inverters at zero together: 10
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-15 08:30:00,2020-06-15 10:30:00,9,max inverters at zero together: 10
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-15 11:30:00,2020-06-15 12:30:00,5,max inverters at zero together: 10
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-15 14:45:00,2020-06-15 14:45:00,1,max inverters at zero together: 2
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-16 11:45:00,2020-06-16 12:00:00,2,max inverters at zero together: 4
+2,Et9kgGMDl729KT4,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,IQ2d7wF4YD8zU1Q,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,IQ2d7wF4YD8zU1Q,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,IQ2d7wF4YD8zU1Q,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,IQ2d7wF4YD8zU1Q,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,IQ2d7wF4YD8zU1Q,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,IQ2d7wF4YD8zU1Q,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,IQ2d7wF4YD8zU1Q,zero_in_sun,2020-06-13 11:15:00,2020-06-13 13:30:00,10,max inverters at zero together: 10
+2,IQ2d7wF4YD8zU1Q,zero_in_sun,2020-06-13 14:15:00,2020-06-13 14:45:00,3,max inverters at zero together: 6
+2,IQ2d7wF4YD8zU1Q,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-16 10:00:00,2020-05-16 11:45:00,8,max inverters at zero together: 8
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-16 12:45:00,2020-05-16 13:45:00,5,max inverters at zero together: 6
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-17 10:00:00,2020-05-17 10:00:00,1,max inverters at zero together: 4
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-17 10:45:00,2020-05-17 11:30:00,4,max inverters at zero together: 7
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-18 11:30:00,2020-05-18 14:30:00,13,max inverters at zero together: 8
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-19 10:45:00,2020-05-19 13:45:00,13,max inverters at zero together: 9
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-20 10:15:00,2020-05-20 11:45:00,7,max inverters at zero together: 9
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-20 12:30:00,2020-05-20 14:00:00,7,max inverters at zero together: 8
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-21 10:15:00,2020-05-21 13:15:00,13,max inverters at zero together: 10
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-23 09:30:00,2020-05-23 14:30:00,21,max inverters at zero together: 8
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-24 10:00:00,2020-05-24 13:15:00,14,max inverters at zero together: 10
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-25 11:15:00,2020-05-25 14:00:00,12,max inverters at zero together: 4
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-26 10:00:00,2020-05-26 14:00:00,17,max inverters at zero together: 5
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-27 09:45:00,2020-05-27 13:30:00,16,max inverters at zero together: 10
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-05-28 10:00:00,2020-05-28 14:15:00,18,max inverters at zero together: 8
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-02 13:00:00,2020-06-02 14:30:00,7,max inverters at zero together: 9
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-03 11:00:00,2020-06-03 12:30:00,7,max inverters at zero together: 10
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-04 10:00:00,2020-06-04 10:30:00,3,max inverters at zero together: 8
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-04 11:00:00,2020-06-04 13:30:00,11,max inverters at zero together: 10
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-05 09:30:00,2020-06-05 09:30:00,1,max inverters at zero together: 5
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-05 10:00:00,2020-06-05 13:30:00,15,max inverters at zero together: 9
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-06 10:30:00,2020-06-06 15:00:00,19,max inverters at zero together: 22
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-07 09:30:00,2020-06-07 14:30:00,21,max inverters at zero together: 10
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-07 15:15:00,2020-06-07 15:15:00,1,max inverters at zero together: 15
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-08 09:45:00,2020-06-08 15:00:00,22,max inverters at zero together: 9
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-09 09:45:00,2020-06-09 14:15:00,19,max inverters at zero together: 10
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-10 09:45:00,2020-06-10 13:15:00,15,max inverters at zero together: 22
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,LYwnQax7tkwH5Cb,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-05-18 13:00:00,2020-05-18 15:00:00,9,max inverters at zero together: 8
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-05-20 10:30:00,2020-05-20 14:30:00,17,max inverters at zero together: 9
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-05-21 11:15:00,2020-05-21 11:15:00,1,max inverters at zero together: 8
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-05-21 12:00:00,2020-05-21 13:15:00,6,max inverters at zero together: 9
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-05-22 10:45:00,2020-05-22 14:00:00,14,max inverters at zero together: 8
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-05-23 09:45:00,2020-05-23 14:30:00,20,max inverters at zero together: 8
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-05-29 11:00:00,2020-05-29 11:30:00,3,max inverters at zero together: 7
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-02 11:45:00,2020-06-02 12:30:00,4,max inverters at zero together: 22
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-02 13:00:00,2020-06-02 14:45:00,8,max inverters at zero together: 9
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-03 11:15:00,2020-06-03 12:30:00,6,max inverters at zero together: 10
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-04 10:00:00,2020-06-04 10:30:00,3,max inverters at zero together: 8
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-04 11:00:00,2020-06-04 13:30:00,11,max inverters at zero together: 10
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-05 09:45:00,2020-06-05 13:30:00,16,max inverters at zero together: 9
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-06 11:30:00,2020-06-06 15:15:00,16,max inverters at zero together: 22
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-07 15:15:00,2020-06-07 15:15:00,1,max inverters at zero together: 15
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-08 10:00:00,2020-06-08 15:00:00,21,max inverters at zero together: 9
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-09 09:45:00,2020-06-09 14:15:00,19,max inverters at zero together: 10
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-13 11:15:00,2020-06-13 13:30:00,10,max inverters at zero together: 10
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-13 14:00:00,2020-06-13 14:45:00,4,max inverters at zero together: 6
+2,LlT2YUhhzqhg5Sw,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-05-15 13:00:00,2020-05-15 14:00:00,5,max inverters at zero together: 7
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-05-16 10:45:00,2020-05-16 12:00:00,6,max inverters at zero together: 8
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-05-17 13:00:00,2020-05-17 13:15:00,2,max inverters at zero together: 5
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-05-24 11:15:00,2020-05-24 14:45:00,15,max inverters at zero together: 10
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-05-28 10:15:00,2020-05-28 14:45:00,19,max inverters at zero together: 8
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-03 14:15:00,2020-06-03 14:15:00,1,max inverters at zero together: 8
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-03 15:00:00,2020-06-03 15:15:00,2,max inverters at zero together: 8
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-07 15:15:00,2020-06-07 15:15:00,1,max inverters at zero together: 15
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-12 13:30:00,2020-06-12 13:30:00,1,max inverters at zero together: 5
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-13 11:15:00,2020-06-13 13:30:00,10,max inverters at zero together: 10
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-13 14:00:00,2020-06-13 14:00:00,1,max inverters at zero together: 6
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-13 14:30:00,2020-06-13 14:45:00,2,max inverters at zero together: 6
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-14 10:15:00,2020-06-14 14:15:00,17,max inverters at zero together: 10
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-15 09:00:00,2020-06-15 09:15:00,2,max inverters at zero together: 9
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-15 10:00:00,2020-06-15 13:00:00,13,max inverters at zero together: 10
+2,Mx2yZCDsyf6DPfv,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,NgDl19wMapZy17u,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,NgDl19wMapZy17u,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,NgDl19wMapZy17u,zero_in_sun,2020-06-03 14:15:00,2020-06-03 14:15:00,1,max inverters at zero together: 8
+2,NgDl19wMapZy17u,zero_in_sun,2020-06-04 13:30:00,2020-06-04 13:30:00,1,max inverters at zero together: 10
+2,NgDl19wMapZy17u,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,NgDl19wMapZy17u,zero_in_sun,2020-06-10 09:45:00,2020-06-10 12:45:00,13,max inverters at zero together: 22
+2,NgDl19wMapZy17u,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,NgDl19wMapZy17u,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,NgDl19wMapZy17u,zero_in_sun,2020-06-13 11:15:00,2020-06-13 13:15:00,9,max inverters at zero together: 10
+2,NgDl19wMapZy17u,zero_in_sun,2020-06-14 13:00:00,2020-06-14 13:45:00,4,max inverters at zero together: 10
+2,NgDl19wMapZy17u,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-16 10:00:00,2020-05-16 12:00:00,9,max inverters at zero together: 8
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-16 12:45:00,2020-05-16 13:45:00,5,max inverters at zero together: 6
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-16 14:30:00,2020-05-16 14:30:00,1,max inverters at zero together: 3
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-18 10:00:00,2020-05-18 10:30:00,3,max inverters at zero together: 5
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-19 10:45:00,2020-05-19 14:00:00,14,max inverters at zero together: 9
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-19 14:30:00,2020-05-19 14:30:00,1,max inverters at zero together: 4
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-20 09:30:00,2020-05-20 14:45:00,22,max inverters at zero together: 9
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-21 09:45:00,2020-05-21 13:15:00,15,max inverters at zero together: 10
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-26 11:30:00,2020-05-26 13:00:00,7,max inverters at zero together: 5
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-27 10:15:00,2020-05-27 14:15:00,17,max inverters at zero together: 10
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-29 12:00:00,2020-05-29 13:00:00,5,max inverters at zero together: 6
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-30 11:00:00,2020-05-30 11:45:00,4,max inverters at zero together: 6
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-05-30 12:30:00,2020-05-30 14:15:00,8,max inverters at zero together: 6
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-02 11:30:00,2020-06-02 12:30:00,5,max inverters at zero together: 22
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-03 11:45:00,2020-06-03 12:30:00,4,max inverters at zero together: 10
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-03 14:15:00,2020-06-03 14:15:00,1,max inverters at zero together: 8
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-03 15:00:00,2020-06-03 15:00:00,1,max inverters at zero together: 8
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-04 11:00:00,2020-06-04 11:00:00,1,max inverters at zero together: 5
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-06 09:15:00,2020-06-06 15:00:00,24,max inverters at zero together: 22
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-09 11:15:00,2020-06-09 12:15:00,5,max inverters at zero together: 10
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-10 12:30:00,2020-06-10 13:45:00,6,max inverters at zero together: 10
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-15 09:15:00,2020-06-15 09:15:00,1,max inverters at zero together: 9
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-15 10:00:00,2020-06-15 11:30:00,7,max inverters at zero together: 10
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-15 12:00:00,2020-06-15 13:00:00,5,max inverters at zero together: 10
+2,PeE6FRyGXUgsRhN,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-05-15 10:15:00,2020-05-15 12:30:00,10,max inverters at zero together: 8
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-05-19 10:45:00,2020-05-19 14:30:00,16,max inverters at zero together: 9
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-05-24 10:30:00,2020-05-24 14:00:00,15,max inverters at zero together: 10
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-05-28 10:30:00,2020-05-28 14:45:00,18,max inverters at zero together: 8
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-07 15:15:00,2020-06-07 15:15:00,1,max inverters at zero together: 15
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-12 13:30:00,2020-06-12 13:30:00,1,max inverters at zero together: 5
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-13 10:30:00,2020-06-13 10:45:00,2,max inverters at zero together: 22
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-13 11:15:00,2020-06-13 13:30:00,10,max inverters at zero together: 10
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-13 14:00:00,2020-06-13 14:00:00,1,max inverters at zero together: 6
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-14 09:30:00,2020-06-14 14:15:00,20,max inverters at zero together: 10
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-14 15:00:00,2020-06-14 15:00:00,1,max inverters at zero together: 1
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-15 08:30:00,2020-06-15 11:15:00,12,max inverters at zero together: 10
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-15 11:45:00,2020-06-15 12:45:00,5,max inverters at zero together: 10
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-16 11:45:00,2020-06-16 12:00:00,2,max inverters at zero together: 4
+2,Qf4GUc1pJu5T6c6,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-15 09:45:00,2020-05-15 12:45:00,13,max inverters at zero together: 8
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-17 09:30:00,2020-05-17 10:00:00,3,max inverters at zero together: 4
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-17 12:45:00,2020-05-17 13:15:00,3,max inverters at zero together: 5
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-17 13:45:00,2020-05-17 14:15:00,3,max inverters at zero together: 5
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-18 09:45:00,2020-05-18 10:15:00,3,max inverters at zero together: 5
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-18 11:15:00,2020-05-18 13:45:00,11,max inverters at zero together: 8
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-19 10:45:00,2020-05-19 13:30:00,12,max inverters at zero together: 9
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-20 14:15:00,2020-05-20 14:15:00,1,max inverters at zero together: 8
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-21 09:30:00,2020-05-21 09:45:00,2,max inverters at zero together: 5
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-21 10:15:00,2020-05-21 10:30:00,2,max inverters at zero together: 10
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-21 12:15:00,2020-05-21 12:45:00,3,max inverters at zero together: 9
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-22 09:00:00,2020-05-22 12:45:00,16,max inverters at zero together: 8
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-23 09:45:00,2020-05-23 13:00:00,14,max inverters at zero together: 8
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-24 09:45:00,2020-05-24 12:00:00,10,max inverters at zero together: 10
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-25 09:45:00,2020-05-25 13:30:00,16,max inverters at zero together: 4
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-28 11:00:00,2020-05-28 13:00:00,9,max inverters at zero together: 7
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-28 13:30:00,2020-05-28 13:30:00,1,max inverters at zero together: 7
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-29 09:30:00,2020-05-29 12:00:00,11,max inverters at zero together: 7
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-30 11:00:00,2020-05-30 11:45:00,4,max inverters at zero together: 6
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-05-30 12:30:00,2020-05-30 13:45:00,6,max inverters at zero together: 6
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-02 13:00:00,2020-06-02 13:30:00,3,max inverters at zero together: 9
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-03 11:00:00,2020-06-03 12:15:00,6,max inverters at zero together: 10
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-04 10:00:00,2020-06-04 10:00:00,1,max inverters at zero together: 8
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-05 09:30:00,2020-06-05 11:30:00,9,max inverters at zero together: 9
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-06 09:00:00,2020-06-06 11:45:00,12,max inverters at zero together: 10
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-06 13:00:00,2020-06-06 13:30:00,3,max inverters at zero together: 10
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-07 09:30:00,2020-06-07 13:45:00,18,max inverters at zero together: 10
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-07 15:15:00,2020-06-07 15:15:00,1,max inverters at zero together: 15
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-08 09:30:00,2020-06-08 14:00:00,19,max inverters at zero together: 9
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-09 09:45:00,2020-06-09 10:00:00,2,max inverters at zero together: 7
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-09 10:45:00,2020-06-09 12:15:00,7,max inverters at zero together: 10
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-09 13:00:00,2020-06-09 13:45:00,4,max inverters at zero together: 9
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-10 09:45:00,2020-06-10 11:30:00,8,max inverters at zero together: 22
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-10 12:00:00,2020-06-10 12:30:00,3,max inverters at zero together: 10
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-13 10:30:00,2020-06-13 10:45:00,2,max inverters at zero together: 22
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-14 09:30:00,2020-06-14 11:30:00,9,max inverters at zero together: 8
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-14 12:30:00,2020-06-14 14:00:00,7,max inverters at zero together: 10
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-15 08:30:00,2020-06-15 10:30:00,9,max inverters at zero together: 10
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-15 11:30:00,2020-06-15 12:30:00,5,max inverters at zero together: 10
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-15 14:45:00,2020-06-15 14:45:00,1,max inverters at zero together: 2
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-16 11:45:00,2020-06-16 11:45:00,1,max inverters at zero together: 4
+2,Quc1TzYxW2pYoWX,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-05-17 13:15:00,2020-05-17 13:15:00,1,max inverters at zero together: 5
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-05-17 13:45:00,2020-05-17 14:15:00,3,max inverters at zero together: 5
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-05-18 10:30:00,2020-05-18 10:30:00,1,max inverters at zero together: 4
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-05-18 11:00:00,2020-05-18 12:45:00,8,max inverters at zero together: 8
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-05-21 10:00:00,2020-05-21 13:15:00,14,max inverters at zero together: 10
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-05-22 13:30:00,2020-05-22 14:15:00,4,max inverters at zero together: 8
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-05-27 11:15:00,2020-05-27 13:45:00,11,max inverters at zero together: 10
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-05-30 12:30:00,2020-05-30 14:30:00,9,max inverters at zero together: 6
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-02 11:30:00,2020-06-02 12:30:00,5,max inverters at zero together: 22
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-03 11:45:00,2020-06-03 12:30:00,4,max inverters at zero together: 10
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-03 15:00:00,2020-06-03 15:00:00,1,max inverters at zero together: 8
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-04 11:15:00,2020-06-04 13:30:00,10,max inverters at zero together: 10
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-04 14:15:00,2020-06-04 14:15:00,1,max inverters at zero together: 4
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-06 09:15:00,2020-06-06 14:30:00,22,max inverters at zero together: 22
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-07 09:45:00,2020-06-07 15:15:00,23,max inverters at zero together: 15
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-13 11:15:00,2020-06-13 13:30:00,10,max inverters at zero together: 10
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-13 14:00:00,2020-06-13 14:00:00,1,max inverters at zero together: 6
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-14 10:30:00,2020-06-14 14:00:00,15,max inverters at zero together: 10
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-15 09:15:00,2020-06-15 13:00:00,16,max inverters at zero together: 10
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-15 14:00:00,2020-06-15 14:00:00,1,max inverters at zero together: 2
+2,V94E5Ben1TlhnDV,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,WcxssY2VbP4hApt,zero_in_sun,2020-05-22 09:15:00,2020-05-22 16:30:00,30,max inverters at zero together: 8
+2,WcxssY2VbP4hApt,zero_in_sun,2020-05-23 07:30:00,2020-05-23 12:15:00,20,max inverters at zero together: 8
+2,WcxssY2VbP4hApt,zero_in_sun,2020-05-27 09:30:00,2020-05-27 15:00:00,23,max inverters at zero together: 10
+2,WcxssY2VbP4hApt,zero_in_sun,2020-05-31 13:00:00,2020-05-31 14:30:00,7,max inverters at zero together: 1
+2,WcxssY2VbP4hApt,zero_in_sun,2020-05-31 15:00:00,2020-05-31 15:00:00,1,max inverters at zero together: 1
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-02 11:30:00,2020-06-02 12:30:00,5,max inverters at zero together: 22
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-02 13:00:00,2020-06-02 14:45:00,8,max inverters at zero together: 9
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-04 11:15:00,2020-06-04 13:30:00,10,max inverters at zero together: 10
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-04 14:15:00,2020-06-04 14:15:00,1,max inverters at zero together: 4
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-05 10:00:00,2020-06-05 13:30:00,15,max inverters at zero together: 9
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-07 09:30:00,2020-06-07 15:15:00,24,max inverters at zero together: 15
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-08 10:30:00,2020-06-08 15:00:00,19,max inverters at zero together: 9
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-09 10:15:00,2020-06-09 14:00:00,16,max inverters at zero together: 10
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-10 12:00:00,2020-06-10 13:15:00,6,max inverters at zero together: 10
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-10 13:45:00,2020-06-10 13:45:00,1,max inverters at zero together: 3
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-13 10:30:00,2020-06-13 10:45:00,2,max inverters at zero together: 22
+2,WcxssY2VbP4hApt,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,mqwcsP2rE7J0TFp,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,mqwcsP2rE7J0TFp,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,mqwcsP2rE7J0TFp,zero_in_sun,2020-06-03 14:15:00,2020-06-03 14:15:00,1,max inverters at zero together: 8
+2,mqwcsP2rE7J0TFp,zero_in_sun,2020-06-04 12:00:00,2020-06-04 12:15:00,2,max inverters at zero together: 9
+2,mqwcsP2rE7J0TFp,zero_in_sun,2020-06-04 13:30:00,2020-06-04 13:30:00,1,max inverters at zero together: 10
+2,mqwcsP2rE7J0TFp,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,mqwcsP2rE7J0TFp,zero_in_sun,2020-06-10 09:45:00,2020-06-10 12:45:00,13,max inverters at zero together: 22
+2,mqwcsP2rE7J0TFp,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,mqwcsP2rE7J0TFp,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,mqwcsP2rE7J0TFp,zero_in_sun,2020-06-13 11:15:00,2020-06-13 11:30:00,2,max inverters at zero together: 10
+2,mqwcsP2rE7J0TFp,zero_in_sun,2020-06-14 13:00:00,2020-06-14 13:45:00,4,max inverters at zero together: 10
+2,mqwcsP2rE7J0TFp,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-05-15 13:00:00,2020-05-15 14:45:00,8,max inverters at zero together: 7
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-05-17 13:00:00,2020-05-17 13:15:00,2,max inverters at zero together: 5
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-05-17 13:45:00,2020-05-17 14:15:00,3,max inverters at zero together: 5
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-05-21 10:30:00,2020-05-21 10:45:00,2,max inverters at zero together: 10
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-05-24 11:30:00,2020-05-24 14:45:00,14,max inverters at zero together: 10
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-05-28 10:15:00,2020-05-28 14:30:00,18,max inverters at zero together: 8
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-03 15:00:00,2020-06-03 15:15:00,2,max inverters at zero together: 8
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-04 11:15:00,2020-06-04 13:30:00,10,max inverters at zero together: 10
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-04 14:15:00,2020-06-04 14:15:00,1,max inverters at zero together: 4
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-07 15:15:00,2020-06-07 15:15:00,1,max inverters at zero together: 15
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-08 10:45:00,2020-06-08 14:30:00,16,max inverters at zero together: 9
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-12 13:30:00,2020-06-12 13:30:00,1,max inverters at zero together: 5
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-13 11:15:00,2020-06-13 13:30:00,10,max inverters at zero together: 10
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-13 14:00:00,2020-06-13 14:00:00,1,max inverters at zero together: 6
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-13 14:45:00,2020-06-13 14:45:00,1,max inverters at zero together: 6
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-14 10:30:00,2020-06-14 14:15:00,16,max inverters at zero together: 10
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-15 09:00:00,2020-06-15 09:15:00,2,max inverters at zero together: 9
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-15 10:00:00,2020-06-15 13:00:00,13,max inverters at zero together: 10
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-15 14:00:00,2020-06-15 14:00:00,1,max inverters at zero together: 2
+2,oZ35aAeoifZaQzV,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-05-15 11:15:00,2020-05-15 14:00:00,12,max inverters at zero together: 8
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-05-16 10:30:00,2020-05-16 11:15:00,4,max inverters at zero together: 7
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-05-18 10:00:00,2020-05-18 10:30:00,3,max inverters at zero together: 5
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-05-19 10:45:00,2020-05-19 14:30:00,16,max inverters at zero together: 9
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-05-20 10:00:00,2020-05-20 14:45:00,20,max inverters at zero together: 9
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-05-21 10:00:00,2020-05-21 13:15:00,14,max inverters at zero together: 10
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-05-27 10:45:00,2020-05-27 14:15:00,15,max inverters at zero together: 10
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-05-29 12:30:00,2020-05-29 13:00:00,3,max inverters at zero together: 4
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-05-30 11:00:00,2020-05-30 12:00:00,5,max inverters at zero together: 6
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-05-30 12:30:00,2020-05-30 14:30:00,9,max inverters at zero together: 6
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-02 11:30:00,2020-06-02 12:30:00,5,max inverters at zero together: 22
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-03 14:15:00,2020-06-03 14:15:00,1,max inverters at zero together: 8
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-03 15:00:00,2020-06-03 15:00:00,1,max inverters at zero together: 8
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-04 11:15:00,2020-06-04 13:30:00,10,max inverters at zero together: 10
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-04 14:15:00,2020-06-04 14:15:00,1,max inverters at zero together: 4
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-06 09:15:00,2020-06-06 14:30:00,22,max inverters at zero together: 22
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-13 10:30:00,2020-06-13 10:45:00,2,max inverters at zero together: 22
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-14 10:30:00,2020-06-14 14:00:00,15,max inverters at zero together: 10
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-15 09:15:00,2020-06-15 09:15:00,1,max inverters at zero together: 9
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-15 10:00:00,2020-06-15 11:30:00,7,max inverters at zero together: 10
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-15 12:00:00,2020-06-15 13:00:00,5,max inverters at zero together: 10
+2,oZZkBaNadn6DNKz,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-05-16 10:00:00,2020-05-16 12:00:00,9,max inverters at zero together: 8
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-05-16 12:45:00,2020-05-16 13:45:00,5,max inverters at zero together: 6
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-05-17 10:45:00,2020-05-17 11:30:00,4,max inverters at zero together: 7
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-05-18 12:00:00,2020-05-18 12:00:00,1,max inverters at zero together: 8
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-05-18 12:45:00,2020-05-18 15:00:00,10,max inverters at zero together: 8
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-05-19 11:00:00,2020-05-19 13:45:00,12,max inverters at zero together: 9
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-05-20 10:15:00,2020-05-20 14:15:00,17,max inverters at zero together: 9
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-05-21 10:00:00,2020-05-21 13:15:00,14,max inverters at zero together: 10
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-05-23 09:45:00,2020-05-23 14:30:00,20,max inverters at zero together: 8
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-05-25 11:15:00,2020-05-25 13:00:00,8,max inverters at zero together: 4
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-05-26 10:00:00,2020-05-26 14:00:00,17,max inverters at zero together: 5
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-05-28 13:45:00,2020-05-28 14:30:00,4,max inverters at zero together: 8
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-02 11:45:00,2020-06-02 11:45:00,1,max inverters at zero together: 10
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-02 12:15:00,2020-06-02 12:30:00,2,max inverters at zero together: 22
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-02 13:00:00,2020-06-02 14:45:00,8,max inverters at zero together: 9
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-03 11:45:00,2020-06-03 12:30:00,4,max inverters at zero together: 10
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-04 09:45:00,2020-06-04 10:00:00,2,max inverters at zero together: 8
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-05 09:30:00,2020-06-05 13:30:00,17,max inverters at zero together: 9
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-06 10:30:00,2020-06-06 15:00:00,19,max inverters at zero together: 22
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-07 10:30:00,2020-06-07 14:45:00,18,max inverters at zero together: 10
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-07 15:15:00,2020-06-07 15:15:00,1,max inverters at zero together: 15
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-08 09:45:00,2020-06-08 15:00:00,22,max inverters at zero together: 9
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-09 10:15:00,2020-06-09 14:15:00,17,max inverters at zero together: 10
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,q49J1IKaHRwDQnt,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-05-15 10:15:00,2020-05-15 13:00:00,12,max inverters at zero together: 8
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-05-17 09:45:00,2020-05-17 11:15:00,7,max inverters at zero together: 7
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-05-18 11:15:00,2020-05-18 13:30:00,10,max inverters at zero together: 8
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-05-19 10:45:00,2020-05-19 12:30:00,8,max inverters at zero together: 9
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-05-20 10:15:00,2020-05-20 11:30:00,6,max inverters at zero together: 9
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-05-21 10:00:00,2020-05-21 13:15:00,14,max inverters at zero together: 10
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-05-23 09:30:00,2020-05-23 14:30:00,21,max inverters at zero together: 8
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-05-24 10:00:00,2020-05-24 12:45:00,12,max inverters at zero together: 10
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-05-25 10:30:00,2020-05-25 14:00:00,15,max inverters at zero together: 4
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-05-26 10:00:00,2020-05-26 10:30:00,3,max inverters at zero together: 3
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-05-27 09:45:00,2020-05-27 12:00:00,10,max inverters at zero together: 10
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-05-28 10:00:00,2020-05-28 14:15:00,18,max inverters at zero together: 8
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-02 11:45:00,2020-06-02 11:45:00,1,max inverters at zero together: 10
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-02 13:00:00,2020-06-02 14:30:00,7,max inverters at zero together: 9
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-03 11:00:00,2020-06-03 11:15:00,2,max inverters at zero together: 6
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-03 11:45:00,2020-06-03 12:30:00,4,max inverters at zero together: 10
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-05 09:30:00,2020-06-05 09:30:00,1,max inverters at zero together: 5
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-05 10:00:00,2020-06-05 13:15:00,14,max inverters at zero together: 9
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-06 09:30:00,2020-06-06 15:00:00,23,max inverters at zero together: 22
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-07 10:00:00,2020-06-07 11:00:00,5,max inverters at zero together: 10
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-07 11:30:00,2020-06-07 13:15:00,8,max inverters at zero together: 10
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-07 13:45:00,2020-06-07 13:45:00,1,max inverters at zero together: 10
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-07 15:15:00,2020-06-07 15:15:00,1,max inverters at zero together: 15
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-08 09:30:00,2020-06-08 14:00:00,19,max inverters at zero together: 9
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-09 09:45:00,2020-06-09 11:30:00,8,max inverters at zero together: 10
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-09 12:15:00,2020-06-09 14:15:00,9,max inverters at zero together: 9
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-10 09:45:00,2020-06-10 13:00:00,14,max inverters at zero together: 22
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-15 10:30:00,2020-06-15 10:30:00,1,max inverters at zero together: 10
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-15 11:30:00,2020-06-15 13:00:00,7,max inverters at zero together: 10
+2,rrq4fwE8jgrTyWY,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-05-16 11:45:00,2020-05-16 13:45:00,9,max inverters at zero together: 8
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-05-16 14:30:00,2020-05-16 14:30:00,1,max inverters at zero together: 3
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-05-17 10:45:00,2020-05-17 11:15:00,3,max inverters at zero together: 7
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-05-17 13:45:00,2020-05-17 14:15:00,3,max inverters at zero together: 5
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-05-18 13:15:00,2020-05-18 15:00:00,8,max inverters at zero together: 8
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-05-22 09:30:00,2020-05-22 14:30:00,21,max inverters at zero together: 8
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-05-24 09:45:00,2020-05-24 14:30:00,20,max inverters at zero together: 10
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-05-27 09:30:00,2020-05-27 15:00:00,23,max inverters at zero together: 10
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-05-29 09:30:00,2020-05-29 12:00:00,11,max inverters at zero together: 7
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-05-30 11:00:00,2020-05-30 11:45:00,4,max inverters at zero together: 6
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-06-02 11:30:00,2020-06-02 12:30:00,5,max inverters at zero together: 22
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-06-02 13:00:00,2020-06-02 14:45:00,8,max inverters at zero together: 9
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-06-03 14:15:00,2020-06-03 14:15:00,1,max inverters at zero together: 8
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-06-03 15:00:00,2020-06-03 15:00:00,1,max inverters at zero together: 8
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-06-05 10:00:00,2020-06-05 13:30:00,15,max inverters at zero together: 9
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-06-07 09:30:00,2020-06-07 15:15:00,24,max inverters at zero together: 15
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-06-13 10:30:00,2020-06-13 10:45:00,2,max inverters at zero together: 22
+2,vOuJvMaM2sgwLmb,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,xMbIugepa2P7lBB,zero_in_sun,2020-06-02 12:30:00,2020-06-02 12:30:00,1,max inverters at zero together: 22
+2,xMbIugepa2P7lBB,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,xMbIugepa2P7lBB,zero_in_sun,2020-06-06 14:30:00,2020-06-06 14:30:00,1,max inverters at zero together: 22
+2,xMbIugepa2P7lBB,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,xMbIugepa2P7lBB,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,xMbIugepa2P7lBB,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,xMbIugepa2P7lBB,zero_in_sun,2020-06-13 11:15:00,2020-06-13 13:30:00,10,max inverters at zero together: 10
+2,xMbIugepa2P7lBB,zero_in_sun,2020-06-13 14:15:00,2020-06-13 14:45:00,3,max inverters at zero together: 6
+2,xMbIugepa2P7lBB,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-15 09:45:00,2020-05-15 14:45:00,21,max inverters at zero together: 8
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-16 10:00:00,2020-05-16 12:00:00,9,max inverters at zero together: 8
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-16 12:45:00,2020-05-16 13:45:00,5,max inverters at zero together: 6
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-17 11:00:00,2020-05-17 11:00:00,1,max inverters at zero together: 7
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-18 10:00:00,2020-05-18 10:30:00,3,max inverters at zero together: 5
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-18 11:45:00,2020-05-18 13:00:00,6,max inverters at zero together: 8
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-20 09:15:00,2020-05-20 14:45:00,23,max inverters at zero together: 9
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-21 09:45:00,2020-05-21 13:15:00,15,max inverters at zero together: 10
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-22 10:15:00,2020-05-22 14:30:00,18,max inverters at zero together: 8
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-26 11:00:00,2020-05-26 13:00:00,9,max inverters at zero together: 5
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-27 09:45:00,2020-05-27 14:30:00,20,max inverters at zero together: 10
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-29 10:30:00,2020-05-29 12:30:00,9,max inverters at zero together: 7
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-30 11:00:00,2020-05-30 11:00:00,1,max inverters at zero together: 6
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-05-30 12:30:00,2020-05-30 14:00:00,7,max inverters at zero together: 6
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-02 11:30:00,2020-06-02 12:30:00,5,max inverters at zero together: 22
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-02 14:30:00,2020-06-02 14:45:00,2,max inverters at zero together: 8
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-02 16:15:00,2020-06-02 16:30:00,2,max inverters at zero together: 22
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-03 11:45:00,2020-06-03 12:30:00,4,max inverters at zero together: 10
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-03 14:15:00,2020-06-03 14:15:00,1,max inverters at zero together: 8
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-03 15:00:00,2020-06-03 15:00:00,1,max inverters at zero together: 8
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-04 10:00:00,2020-06-04 10:30:00,3,max inverters at zero together: 8
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-06 09:15:00,2020-06-06 15:00:00,24,max inverters at zero together: 22
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-09 09:45:00,2020-06-09 10:30:00,4,max inverters at zero together: 9
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-10 11:15:00,2020-06-10 11:30:00,2,max inverters at zero together: 22
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-10 12:30:00,2020-06-10 13:45:00,6,max inverters at zero together: 10
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-11 12:00:00,2020-06-11 12:00:00,1,max inverters at zero together: 22
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-13 10:45:00,2020-06-13 10:45:00,1,max inverters at zero together: 22
+2,xoJJ8DcxJEcupym,zero_in_sun,2020-06-16 14:30:00,2020-06-16 14:30:00,1,max inverters at zero together: 22
+2,9kRcWv60rDACzjR,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 1.57 kW
+2,IQ2d7wF4YD8zU1Q,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 0.50 kW
+2,LYwnQax7tkwH5Cb,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 0.96 kW
+2,LlT2YUhhzqhg5Sw,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 1.49 kW
+2,NgDl19wMapZy17u,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 0.96 kW
+2,V94E5Ben1TlhnDV,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 1.06 kW
+2,WcxssY2VbP4hApt,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 1.55 kW
+2,mqwcsP2rE7J0TFp,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 0.53 kW
+2,oZ35aAeoifZaQzV,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 1.00 kW
+2,oZZkBaNadn6DNKz,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 1.58 kW
+2,q49J1IKaHRwDQnt,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 1.50 kW
+2,rrq4fwE8jgrTyWY,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 0.50 kW
+2,vOuJvMaM2sgwLmb,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 1.99 kW
+2,xMbIugepa2P7lBB,production_at_night,2020-05-16 18:00:00,2020-05-16 18:00:00,1,max AC 1.50 kW
+2,WEATHER,irradiation_at_night,2020-05-15 20:45:00,2020-05-15 20:45:00,1,max 0.0001 kW/m2
+2,WEATHER,irradiation_at_night,2020-05-17 22:15:00,2020-05-17 23:15:00,5,max 0.0019 kW/m2
+2,WEATHER,irradiation_at_night,2020-05-18 03:30:00,2020-05-18 03:45:00,2,max 0.0001 kW/m2
+2,WEATHER,irradiation_at_night,2020-05-19 20:00:00,2020-05-19 21:30:00,7,max 0.0029 kW/m2
+2,WEATHER,irradiation_at_night,2020-05-20 00:15:00,2020-05-20 00:30:00,2,max 0.0001 kW/m2
+2,WEATHER,irradiation_at_night,2020-05-31 20:00:00,2020-05-31 20:30:00,3,max 0.0013 kW/m2
+2,WEATHER,irradiation_at_night,2020-05-31 21:45:00,2020-05-31 22:00:00,2,max 0.0001 kW/m2
+2,WEATHER,irradiation_at_night,2020-06-04 22:30:00,2020-06-04 22:45:00,2,max 0.0002 kW/m2
+2,WEATHER,irradiation_at_night,2020-06-07 03:45:00,2020-06-07 03:45:00,1,max 0.0000 kW/m2
+2,WEATHER,irradiation_at_night,2020-06-10 20:00:00,2020-06-10 21:15:00,6,max 0.0008 kW/m2
+2,WEATHER,irradiation_at_night,2020-06-11 02:45:00,2020-06-11 03:45:00,5,max 0.0001 kW/m2
+2,WEATHER,irradiation_at_night,2020-06-12 03:15:00,2020-06-12 03:15:00,1,max 0.0000 kW/m2
+2,WEATHER,irradiation_at_night,2020-06-14 00:45:00,2020-06-14 01:00:00,2,max 0.0001 kW/m2
+2,WEATHER,irradiation_at_night,2020-06-14 03:00:00,2020-06-14 03:00:00,1,max 0.0000 kW/m2
+2,WEATHER,irradiation_at_night,2020-06-16 23:45:00,2020-06-17 00:00:00,2,max 0.0000 kW/m2
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:15:00,1,"largest drop -488,566 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -1,472,508 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -821,791 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-05-22 05:15:00,2020-05-22 05:15:00,1,"largest drop -164,894 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-05-26 03:15:00,2020-05-26 03:15:00,1,"largest drop -167,122 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-05-28 12:45:00,2020-05-28 13:00:00,2,"largest drop -1,853,813 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-05-29 22:00:00,2020-05-29 22:00:00,1,"largest drop -181,263 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-05-30 07:45:00,2020-05-30 07:45:00,1,"largest drop -169,152 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-05-31 08:30:00,2020-05-31 08:30:00,1,"largest drop -169,631 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-01 07:45:00,2020-06-01 12:00:00,3,"largest drop -681,429 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,5,"largest drop -2,048,261 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -2,052,748 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 14:30:00,2,"largest drop -1,900,571 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -2,600,431 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-08 02:15:00,2020-06-08 02:15:00,1,"largest drop -173,424 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-09 05:45:00,2020-06-09 09:45:00,3,"largest drop -771,161 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -1,922,248 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-11 10:45:00,2020-06-11 12:00:00,3,"largest drop -2,438,561 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 20:00:00,3,"largest drop -876,757 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -1,931,691 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-15 17:15:00,2020-06-15 17:15:00,1,"largest drop -176,210 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -1,702,126 kWh"
+2,4UPUqMRk7TRMgml,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 21:00:00,2,"largest drop -2,475,214 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-15 11:30:00,2020-05-15 11:30:00,1,"largest drop -81,018,692 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-16 16:15:00,2020-05-16 16:30:00,2,"largest drop -891,210,198 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:15:00,1,"largest drop -243,057,931 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-18 09:15:00,2020-05-18 09:15:00,1,"largest drop -86,806,499 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -648,158,570 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-21 07:00:00,2020-05-21 18:45:00,5,"largest drop -891,224,651 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-22 07:00:00,2020-05-22 11:30:00,3,"largest drop -162,041,941 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-23 12:15:00,2020-05-23 15:00:00,8,"largest drop -972,259,699 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-24 10:00:00,2020-05-24 21:00:00,12,"largest drop -1,134,313,813 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-26 11:15:00,2020-05-26 11:30:00,2,"largest drop -1,134,325,579 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-27 06:45:00,2020-05-27 17:45:00,3,"largest drop -260,433,116 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-28 13:30:00,2020-05-28 19:45:00,3,"largest drop -1,053,320,289 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-29 13:15:00,2020-05-29 13:15:00,1,"largest drop -81,024,753 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-30 00:00:00,2020-05-30 00:00:00,1,"largest drop -81,025,161 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-05-31 01:30:00,2020-05-31 13:15:00,3,"largest drop -179,414,232 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -324,104,987 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,5,"largest drop -1,053,344,623 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-03 07:45:00,2020-06-03 10:45:00,2,"largest drop -1,041,771,958 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-05 06:30:00,2020-06-05 06:30:00,1,"largest drop -81,027,316 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 19:30:00,3,"largest drop -891,310,728 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -1,215,426,560 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-08 01:30:00,2020-06-08 18:30:00,3,"largest drop -81,029,089 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-09 09:30:00,2020-06-09 20:15:00,3,"largest drop -324,116,780 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -891,325,447 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-11 11:45:00,2020-06-11 12:00:00,2,"largest drop -1,134,418,740 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 13:00:00,2,"largest drop -405,150,904 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -955,001,811 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -810,320,168 kWh"
+2,81aHJ1q11NBPMrL,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -1,053,419,745 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-15 05:15:00,2020-05-15 05:15:00,1,"largest drop -160,551,398 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-16 13:45:00,2020-05-16 13:45:00,1,"largest drop -149,848,747 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -299,698,690 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-18 18:30:00,2020-05-18 18:30:00,1,"largest drop -149,850,043 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -1,048,950,896 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-20 00:00:00,2020-05-20 00:00:00,1,"largest drop -160,554,079 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-21 03:00:00,2020-05-21 10:00:00,3,"largest drop -685,032,438 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-23 00:45:00,2020-05-23 13:00:00,3,"largest drop -149,851,693 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-24 22:45:00,2020-05-24 22:45:00,1,"largest drop -160,556,188 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-25 11:00:00,2020-05-25 11:00:00,1,"largest drop -149,852,361 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-26 06:15:00,2020-05-26 06:15:00,1,"largest drop -149,853,025 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-27 09:15:00,2020-05-27 23:45:00,5,"largest drop -1,648,390,944 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-28 06:00:00,2020-05-28 14:45:00,3,"largest drop -1,648,397,196 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-05-31 01:30:00,2020-05-31 01:30:00,1,"largest drop -149,855,491 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -899,136,630 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-02 09:30:00,2020-06-02 16:15:00,6,"largest drop -2,097,989,930 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -1,605,608,277 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-04 01:30:00,2020-06-04 01:30:00,1,"largest drop -149,856,958 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 14:30:00,2,"largest drop -1,948,151,440 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-07 01:30:00,2020-06-07 15:15:00,4,"largest drop -1,948,153,925 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-08 12:15:00,2020-06-08 17:00:00,4,"largest drop -160,562,340 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -1,049,008,651 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -1,948,163,025 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 12:00:00,1,"largest drop -2,247,883,513 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 13:00:00,2,"largest drop -749,295,950 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -1,605,636,772 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -1,198,885,777 kWh"
+2,9kRcWv60rDACzjR,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -1,798,331,861 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -228,756 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-05-18 20:30:00,2020-05-18 20:30:00,1,"largest drop -114,787 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -738,422 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-05-21 04:45:00,2020-05-21 10:00:00,3,"largest drop -461,370 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-05-23 00:45:00,2020-05-23 00:45:00,1,"largest drop -115,941 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-05-28 13:30:00,2020-05-28 13:30:00,1,"largest drop -1,302,811 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-05-29 09:15:00,2020-05-29 09:15:00,1,"largest drop -118,510 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -710,450 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,5,"largest drop -1,681,911 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -1,324,282 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-04 22:30:00,2020-06-04 22:30:00,1,"largest drop -120,744 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-05 02:00:00,2020-06-05 02:00:00,1,"largest drop -120,744 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 14:30:00,2,"largest drop -1,572,704 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -1,558,209 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-08 10:00:00,2020-06-08 10:00:00,1,"largest drop -121,324 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-09 07:45:00,2020-06-09 09:45:00,2,"largest drop -729,338 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -1,583,223 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-11 00:30:00,2020-06-11 12:00:00,2,"largest drop -1,707,887 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-12 02:00:00,2020-06-12 17:30:00,5,"largest drop -488,930 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -1,224,347 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-14 10:00:00,2020-06-14 17:00:00,2,"largest drop -122,818 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -1,056,556 kWh"
+2,Et9kgGMDl729KT4,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -1,358,726 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -2,661,576 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-05-18 16:45:00,2020-05-18 16:45:00,1,"largest drop -1,426,626 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-05-19 09:00:00,2020-05-19 10:15:00,2,"largest drop -9,987,669 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -6,693,577 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,4,"largest drop -20,085,744 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -14,733,511 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-04 08:15:00,2020-06-04 15:15:00,2,"largest drop -1,435,706 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-06 05:00:00,2020-06-06 14:30:00,3,"largest drop -15,997,672 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-07 01:30:00,2020-06-07 15:15:00,4,"largest drop -17,442,155 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-09 04:15:00,2020-06-09 09:45:00,2,"largest drop -8,054,909 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 23:00:00,4,"largest drop -18,707,517 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 12:00:00,1,"largest drop -20,151,427 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 13:00:00,2,"largest drop -6,142,739 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -13,439,751 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -10,762,396 kWh"
+2,IQ2d7wF4YD8zU1Q,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -15,858,527 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-05-15 20:15:00,2020-05-15 20:15:00,1,"largest drop -119,664,473 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -350,447,083 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -837,657,552 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-05-20 08:30:00,2020-05-20 08:30:00,1,"largest drop -119,665,344 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -478,663,437 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-05-26 17:00:00,2020-05-26 17:00:00,1,"largest drop -128,215,420 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-05-28 13:30:00,2020-05-28 13:30:00,1,"largest drop -1,316,350,269 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 22:30:00,3,"largest drop -658,184,722 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,5,"largest drop -1,675,383,649 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -1,316,375,124 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 15:00:00,3,"largest drop -1,555,725,249 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -1,555,727,366 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -837,701,726 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -1,675,406,219 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 15:00:00,2,"largest drop -1,795,081,115 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 13:00:00,2,"largest drop -598,361,762 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-06-13 01:15:00,2020-06-13 10:45:00,4,"largest drop -1,196,725,875 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-06-16 09:15:00,2020-06-16 14:30:00,3,"largest drop -957,392,368 kWh"
+2,LYwnQax7tkwH5Cb,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -1,316,417,283 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-05-16 17:00:00,2020-05-16 17:00:00,1,"largest drop -18,840,603 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -55,176,932 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -150,731,853 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -94,210,846 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-05-27 04:45:00,2020-05-27 22:15:00,2,"largest drop -20,190,906 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-05-28 13:30:00,2020-05-28 13:30:00,1,"largest drop -207,304,249 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -123,856,025 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,4,"largest drop -282,718,783 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -207,329,180 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-05 10:15:00,2020-06-05 20:45:00,2,"largest drop -18,848,689 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 15:00:00,3,"largest drop -245,035,941 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -245,042,928 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-08 11:45:00,2020-06-08 11:45:00,1,"largest drop -18,849,614 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-09 09:30:00,2020-06-09 16:30:00,3,"largest drop -113,098,843 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -245,051,387 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 12:00:00,1,"largest drop -282,756,343 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 13:00:00,2,"largest drop -94,253,539 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-13 05:15:00,2020-06-13 16:30:00,5,"largest drop -207,360,468 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-15 16:15:00,2020-06-15 16:15:00,1,"largest drop -18,851,849 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -150,817,914 kWh"
+2,LlT2YUhhzqhg5Sw,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -226,230,013 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -329,475 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -1,158,565 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -833,039 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-05-23 08:15:00,2020-05-23 08:15:00,1,"largest drop -167,652 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-05-26 03:15:00,2020-05-26 03:15:00,1,"largest drop -169,344 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-05-27 13:00:00,2020-05-27 13:00:00,1,"largest drop -170,018 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-05-28 06:30:00,2020-05-28 16:45:00,4,"largest drop -1,707,225 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-05-29 22:45:00,2020-05-29 22:45:00,1,"largest drop -171,383 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -1,035,380 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-02 11:00:00,2020-06-02 16:15:00,6,"largest drop -2,420,457 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -1,732,569 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-04 10:45:00,2020-06-04 10:45:00,1,"largest drop -173,496 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 14:30:00,2,"largest drop -2,273,503 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -2,443,980 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -1,132,987 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -2,299,021 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-11 02:15:00,2020-06-11 12:00:00,2,"largest drop -2,480,401 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 13:00:00,2,"largest drop -1,064,828 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -1,777,081 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -1,530,058 kWh"
+2,Mx2yZCDsyf6DPfv,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -2,145,476 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-05-16 02:30:00,2020-05-16 10:30:00,2,"largest drop -7,434,804 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 22:15:00,4,"largest drop -14,870,999 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-05-18 12:45:00,2020-05-18 12:45:00,1,"largest drop -7,435,748 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-05-19 10:00:00,2020-05-19 10:15:00,2,"largest drop -48,336,480 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-05-30 06:30:00,2020-05-30 06:30:00,1,"largest drop -7,442,008 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-05-31 04:45:00,2020-05-31 15:45:00,2,"largest drop -7,442,881 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -44,658,929 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,4,"largest drop -111,652,156 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-03 00:15:00,2020-06-03 10:45:00,2,"largest drop -81,882,111 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-05 08:45:00,2020-06-05 08:45:00,1,"largest drop -7,444,353 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 14:30:00,2,"largest drop -96,258,793 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -96,798,069 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -44,680,667 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -103,730,145 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-11 01:45:00,2020-06-11 12:00:00,2,"largest drop -104,265,207 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 16:00:00,3,"largest drop -34,047,118 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -74,480,539 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -59,594,884 kWh"
+2,NgDl19wMapZy17u,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -87,799,236 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -179,782,212 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -809,026,597 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -449,460,874 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-05-23 09:15:00,2020-05-23 15:45:00,2,"largest drop -89,893,374 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-05-24 04:45:00,2020-05-24 04:45:00,1,"largest drop -96,314,593 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-05-28 13:30:00,2020-05-28 22:45:00,2,"largest drop -988,854,594 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-05-30 00:30:00,2020-05-30 14:45:00,2,"largest drop -96,317,698 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -622,860,520 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-02 03:00:00,2020-06-02 16:15:00,5,"largest drop -1,348,464,710 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -988,877,878 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-04 10:30:00,2020-06-04 11:00:00,3,"largest drop -988,880,825 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 15:00:00,3,"largest drop -1,258,587,137 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -1,078,795,350 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -577,930,895 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -1,168,711,184 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 16:00:00,2,"largest drop -1,258,615,135 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 16:45:00,3,"largest drop -449,506,846 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -899,016,174 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -719,223,301 kWh"
+2,PeE6FRyGXUgsRhN,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -1,078,838,208 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-05-16 07:45:00,2020-05-16 07:45:00,1,"largest drop -55,895,102 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -111,791,953 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -391,277,649 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -279,487,943 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-05-22 05:15:00,2020-05-22 05:15:00,1,"largest drop -55,898,092 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-05-23 18:45:00,2020-05-23 18:45:00,1,"largest drop -55,899,390 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-05-26 03:15:00,2020-05-26 18:30:00,3,"largest drop -614,910,170 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-05-28 12:45:00,2020-05-28 13:00:00,2,"largest drop -503,115,416 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-05-29 17:30:00,2020-05-29 18:30:00,2,"largest drop -55,902,357 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -335,421,177 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,5,"largest drop -782,653,939 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -559,042,190 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 14:30:00,2,"largest drop -726,776,863 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 16:15:00,4,"largest drop -778,697,444 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -359,403,739 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-10 03:30:00,2020-06-10 14:00:00,4,"largest drop -726,802,160 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 12:00:00,1,"largest drop -782,714,518 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 21:30:00,3,"largest drop -223,633,871 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -559,087,021 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-14 08:15:00,2020-06-14 08:15:00,1,"largest drop -55,908,782 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -479,223,403 kWh"
+2,Qf4GUc1pJu5T6c6,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -670,916,150 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -43,936,292 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-05-18 20:30:00,2020-05-18 20:30:00,1,"largest drop -21,968,402 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -188,301,180 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -109,843,916 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-05-28 13:30:00,2020-05-28 14:45:00,2,"largest drop -241,683,487 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-05-29 04:30:00,2020-05-29 04:30:00,1,"largest drop -21,971,391 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-05-30 16:15:00,2020-05-30 19:45:00,2,"largest drop -21,971,923 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-05-31 04:45:00,2020-05-31 04:45:00,1,"largest drop -21,971,923 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -152,237,633 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,5,"largest drop -307,617,923 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 14:30:00,2,"largest drop -241,702,378 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 14:30:00,2,"largest drop -285,659,894 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -282,523,575 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-08 07:30:00,2020-06-08 19:00:00,2,"largest drop -21,974,310 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-09 05:30:00,2020-06-09 09:45:00,2,"largest drop -153,820,765 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -285,670,109 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-11 00:30:00,2020-06-11 12:00:00,2,"largest drop -329,622,480 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 17:30:00,3,"largest drop -87,900,266 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 16:45:00,4,"largest drop -219,752,674 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-15 04:15:00,2020-06-15 04:15:00,1,"largest drop -23,545,402 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -188,366,346 kWh"
+2,Quc1TzYxW2pYoWX,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 18:30:00,2,"largest drop -263,715,721 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-05-15 08:15:00,2020-05-15 08:15:00,1,"largest drop -94,138,778 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-05-16 06:15:00,2020-05-16 21:30:00,2,"largest drop -94,140,014 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -282,420,925 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-05-18 15:15:00,2020-05-18 15:15:00,1,"largest drop -94,140,454 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -847,267,235 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-05-20 16:30:00,2020-05-20 16:30:00,1,"largest drop -94,141,647 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-05-21 06:30:00,2020-05-21 13:00:00,4,"largest drop -753,135,138 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-05-25 05:30:00,2020-05-25 05:30:00,1,"largest drop -94,143,923 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-05-28 13:30:00,2020-05-28 18:15:00,2,"largest drop -1,035,605,256 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-05-29 19:00:00,2020-05-29 19:00:00,1,"largest drop -94,146,683 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 14:45:00,3,"largest drop -652,308,842 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,4,"largest drop -1,412,218,960 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -1,035,631,077 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 15:00:00,3,"largest drop -1,318,089,633 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-07 06:15:00,2020-06-07 15:15:00,4,"largest drop -1,129,793,358 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-08 09:15:00,2020-06-08 09:15:00,1,"largest drop -108,633,958 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -807,001,819 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -1,223,960,354 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-11 10:30:00,2020-06-11 12:00:00,2,"largest drop -1,412,266,695 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 13:00:00,2,"largest drop -659,059,856 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -941,516,426 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -753,219,711 kWh"
+2,V94E5Ben1TlhnDV,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -1,129,832,843 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -24,228,899 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -84,806,943 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -55,389,214 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-05-22 01:30:00,2020-05-22 18:15:00,5,"largest drop -142,807,194 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-05-23 13:00:00,2020-05-23 13:00:00,1,"largest drop -12,117,151 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-05-25 13:15:00,2020-05-25 13:15:00,1,"largest drop -12,984,068 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-05-26 08:45:00,2020-05-26 11:15:00,4,"largest drop -12,984,493 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-05-27 07:15:00,2020-05-27 22:45:00,22,"largest drop -133,316,320 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-05-28 03:15:00,2020-05-28 23:45:00,36,"largest drop -121,202,677 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-05-29 00:00:00,2020-05-29 23:30:00,19,"largest drop -60,603,891 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-05-30 00:00:00,2020-05-30 19:00:00,33,"largest drop -84,847,189 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-05-31 00:30:00,2020-05-31 17:45:00,17,"largest drop -67,535,103 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-01 07:30:00,2020-06-01 12:00:00,8,"largest drop -72,733,224 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-02 07:30:00,2020-06-02 16:15:00,6,"largest drop -169,714,572 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -129,885,675 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-04 06:45:00,2020-06-04 06:45:00,1,"largest drop -12,122,918 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 20:15:00,3,"largest drop -157,610,160 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -157,612,687 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-08 12:15:00,2020-06-08 13:00:00,2,"largest drop -12,990,272 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -84,871,165 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -157,622,196 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 14:00:00,2,"largest drop -181,874,667 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 17:00:00,3,"largest drop -60,626,371 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -129,916,310 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -97,016,682 kWh"
+2,WcxssY2VbP4hApt,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -145,528,333 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-05-16 23:00:00,2020-05-16 23:00:00,1,"largest drop -39,573,155 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -79,146,808 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -296,806,626 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-05-30 11:15:00,2020-05-30 21:15:00,2,"largest drop -39,580,409 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -237,486,169 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,4,"largest drop -593,720,340 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -435,398,804 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-04 16:15:00,2020-06-04 16:15:00,1,"largest drop -42,409,548 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-06 03:15:00,2020-06-06 15:00:00,4,"largest drop -511,755,334 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -475,006,137 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-08 14:45:00,2020-06-08 14:45:00,1,"largest drop -39,584,107 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -237,507,666 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -551,364,202 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 12:00:00,1,"largest drop -554,194,843 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-12 00:00:00,2020-06-12 13:00:00,3,"largest drop -197,928,075 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -395,858,862 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-14 02:30:00,2020-06-14 17:00:00,3,"largest drop -42,414,127 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-15 09:30:00,2020-06-15 09:30:00,1,"largest drop -39,586,526 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-16 12:45:00,2020-06-16 14:30:00,3,"largest drop -316,698,364 kWh"
+2,mqwcsP2rE7J0TFp,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 16:00:00,2,"largest drop -466,567,770 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-05-15 22:45:00,2020-05-15 22:45:00,1,"largest drop -110,664,810 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-05-16 05:30:00,2020-05-16 05:30:00,1,"largest drop -110,664,810 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -221,331,253 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -774,664,246 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 18:00:00,3,"largest drop -553,337,173 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-05-23 01:30:00,2020-05-23 01:30:00,1,"largest drop -110,668,540 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-05-28 12:45:00,2020-05-28 23:45:00,3,"largest drop -1,106,715,331 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 15:15:00,3,"largest drop -664,040,323 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,5,"largest drop -1,549,431,790 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -1,106,740,683 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-05 21:00:00,2020-06-05 21:00:00,1,"largest drop -110,675,091 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 14:30:00,2,"largest drop -1,438,781,830 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -1,541,560,085 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-08 05:45:00,2020-06-08 05:45:00,1,"largest drop -110,676,173 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -830,074,291 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -1,438,803,329 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-11 00:00:00,2020-06-11 12:00:00,2,"largest drop -1,549,485,064 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 13:00:00,2,"largest drop -553,389,019 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -1,106,780,442 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-14 00:45:00,2020-06-14 20:45:00,2,"largest drop -110,678,406 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-15 05:45:00,2020-06-15 05:45:00,1,"largest drop -110,678,406 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-16 02:15:00,2020-06-16 14:30:00,3,"largest drop -948,676,065 kWh"
+2,oZ35aAeoifZaQzV,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 19:00:00,2,"largest drop -1,328,149,906 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 17:15:00,3,"largest drop -227,746,503 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 22:45:00,4,"largest drop -1,024,866,063 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-05-20 22:30:00,2020-05-20 22:30:00,1,"largest drop -113,874,264 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -569,371,858 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-05-23 12:00:00,2020-05-23 12:00:00,1,"largest drop -113,875,221 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-05-24 07:30:00,2020-05-24 07:30:00,1,"largest drop -113,875,819 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-05-27 22:15:00,2020-05-27 22:15:00,1,"largest drop -113,878,038 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-05-28 13:30:00,2020-05-28 18:15:00,2,"largest drop -1,366,541,192 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-05-29 07:30:00,2020-05-29 19:15:00,2,"largest drop -113,879,117 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-05-31 07:30:00,2020-05-31 13:00:00,2,"largest drop -113,879,362 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -789,025,699 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,4,"largest drop -1,708,203,926 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-06-03 06:30:00,2020-06-03 10:45:00,2,"largest drop -1,252,686,788 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 15:00:00,3,"largest drop -1,594,342,926 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -1,480,468,636 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -854,122,334 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -1,480,486,417 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 12:00:00,1,"largest drop -1,594,374,438 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 16:45:00,3,"largest drop -569,420,916 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -1,138,844,354 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -1,024,969,238 kWh"
+2,oZZkBaNadn6DNKz,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -1,366,628,989 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-05-15 09:45:00,2020-05-15 09:45:00,1,"largest drop -24,168 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -69,383 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-05-19 04:45:00,2020-05-19 10:15:00,2,"largest drop -193,945 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-05-20 09:00:00,2020-05-20 09:00:00,1,"largest drop -25,980 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -123,641 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-05-23 03:45:00,2020-05-23 23:30:00,2,"largest drop -27,626 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-05-26 06:15:00,2020-05-26 06:15:00,1,"largest drop -26,785 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-05-28 13:30:00,2020-05-28 13:30:00,1,"largest drop -308,530 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -195,798 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,4,"largest drop -450,643 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -332,513 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-04 07:45:00,2020-06-04 10:15:00,5,"largest drop -130,576 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 15:00:00,3,"largest drop -404,869 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 19:00:00,4,"largest drop -407,627 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -221,919 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -416,118 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 14:00:00,2,"largest drop -484,746 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 13:00:00,2,"largest drop -195,623 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -328,455 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-14 05:45:00,2020-06-14 16:45:00,2,"largest drop -33,567 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-15 11:45:00,2020-06-15 11:45:00,1,"largest drop -33,746 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 17:15:00,4,"largest drop -274,906 kWh"
+2,q49J1IKaHRwDQnt,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -415,448 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-05-15 13:00:00,2020-05-15 13:00:00,1,"largest drop -8,064,427 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-05-16 22:00:00,2020-05-16 22:00:00,1,"largest drop -8,065,132 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -23,619,725 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-05-18 05:45:00,2020-05-18 23:00:00,2,"largest drop -8,065,744 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -56,460,741 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -40,332,760 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-05-23 08:30:00,2020-05-23 08:30:00,1,"largest drop -8,067,272 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-05-26 17:45:00,2020-05-26 17:45:00,1,"largest drop -8,068,666 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-05-28 13:30:00,2020-05-28 13:30:00,1,"largest drop -80,691,833 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -61,108,276 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 18:30:00,7,"largest drop -112,996,064 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -88,784,825 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 15:00:00,3,"largest drop -96,866,816 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-07 07:15:00,2020-06-07 22:30:00,5,"largest drop -104,942,039 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-08 07:45:00,2020-06-08 07:45:00,1,"largest drop -8,649,055 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -56,509,953 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -113,022,723 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-11 11:45:00,2020-06-11 12:00:00,2,"largest drop -113,025,532 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 13:00:00,2,"largest drop -48,441,167 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -88,811,356 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -72,675,745 kWh"
+2,rrq4fwE8jgrTyWY,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -88,828,640 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-05-15 05:15:00,2020-05-15 05:15:00,1,"largest drop -157,997 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-05-16 05:45:00,2020-05-16 13:45:00,2,"largest drop -158,681 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 14:15:00,3,"largest drop -297,269 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -1,044,538 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-05-20 22:30:00,2020-05-20 22:30:00,1,"largest drop -150,209 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -751,411 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-05-22 06:45:00,2020-05-22 06:45:00,1,"largest drop -150,784 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-05-23 13:00:00,2020-05-23 13:00:00,1,"largest drop -302,509 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-05-27 09:15:00,2020-05-27 17:45:00,3,"largest drop -1,531,866 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-05-28 13:30:00,2020-05-28 14:45:00,2,"largest drop -1,849,521 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-05-29 01:15:00,2020-05-29 01:15:00,1,"largest drop -154,334 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-05-31 01:30:00,2020-05-31 02:00:00,2,"largest drop -166,192 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -934,422 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-02 01:45:00,2020-06-02 16:15:00,7,"largest drop -2,183,981 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -1,673,461 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-06 01:45:00,2020-06-06 14:30:00,3,"largest drop -2,047,895 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -2,050,409 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-08 13:00:00,2020-06-08 13:00:00,1,"largest drop -157,869 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -1,109,358 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -2,067,943 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 12:00:00,1,"largest drop -2,390,884 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 17:00:00,3,"largest drop -638,734 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -1,713,563 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-16 13:45:00,2020-06-16 14:30:00,3,"largest drop -1,453,261 kWh"
+2,vOuJvMaM2sgwLmb,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -1,940,963 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-05-15 08:30:00,2020-05-15 21:15:00,2,"largest drop -7,619,006 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-05-16 18:45:00,2020-05-16 18:45:00,1,"largest drop -7,619,558 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-05-17 07:00:00,2020-05-17 13:30:00,3,"largest drop -14,223,530 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -60,965,606 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -35,597,895 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 16:15:00,5,"largest drop -99,678,635 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 20:45:00,2,"largest drop -78,322,822 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-05 00:00:00,2020-06-05 00:00:00,1,"largest drop -7,121,005 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-06 14:15:00,2020-06-06 14:30:00,2,"largest drop -84,954,610 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -92,592,722 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-08 14:45:00,2020-06-08 14:45:00,1,"largest drop -7,122,773 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 09:45:00,1,"largest drop -49,862,975 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -91,592,849 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 12:00:00,1,"largest drop -106,863,109 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-12 08:45:00,2020-06-12 13:00:00,3,"largest drop -32,569,132 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -71,247,440 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-14 10:15:00,2020-06-14 16:00:00,2,"largest drop -7,125,190 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-16 09:00:00,2020-06-16 14:30:00,3,"largest drop -57,008,471 kWh"
+2,xMbIugepa2P7lBB,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -91,624,229 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-05-17 13:15:00,2020-05-17 13:30:00,2,"largest drop -27,887,034 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-05-19 10:15:00,2020-05-19 10:15:00,1,"largest drop -111,552,690 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-05-21 09:45:00,2020-05-21 10:00:00,2,"largest drop -83,668,156 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-05-22 09:00:00,2020-05-22 11:45:00,2,"largest drop -13,945,032 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-05-24 16:00:00,2020-05-24 16:00:00,1,"largest drop -13,946,171 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-05-25 01:30:00,2020-05-25 06:45:00,2,"largest drop -13,946,387 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-05-28 13:30:00,2020-05-28 13:30:00,1,"largest drop -153,427,813 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-01 11:45:00,2020-06-01 12:00:00,2,"largest drop -96,650,184 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-02 11:15:00,2020-06-02 20:15:00,5,"largest drop -209,246,512 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-03 10:45:00,2020-06-03 10:45:00,1,"largest drop -139,500,717 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-06 08:00:00,2020-06-06 15:00:00,4,"largest drop -195,316,430 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-07 09:15:00,2020-06-07 15:15:00,3,"largest drop -167,420,622 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-09 09:45:00,2020-06-09 19:00:00,2,"largest drop -104,643,679 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-10 11:00:00,2020-06-10 14:00:00,3,"largest drop -181,389,264 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-11 12:00:00,2020-06-11 12:00:00,1,"largest drop -195,345,386 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-12 12:45:00,2020-06-12 13:00:00,2,"largest drop -69,767,686 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-13 09:45:00,2020-06-13 10:45:00,3,"largest drop -125,584,116 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-14 20:15:00,2020-06-14 20:15:00,1,"largest drop -13,954,646 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-16 14:15:00,2020-06-16 14:30:00,2,"largest drop -111,642,743 kWh"
+2,xoJJ8DcxJEcupym,total_yield_decrease,2020-06-17 13:45:00,2020-06-17 13:45:00,1,"largest drop -167,467,406 kWh"
