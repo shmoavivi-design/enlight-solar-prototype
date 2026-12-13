@@ -96,5 +96,4 @@ Check files (`refusal_test/`, `prompt_comparison.md`, `b4_check_patterns.md`, `*
 ## Use of AI and time spent
 
 Claude (chat) for analysis, method decisions and writing; Claude Code for running and editing the code and for
-answering the Part B prompts. I reviewed every decision and can explain every line. Time spent: about 5–6 hours (more than the suggested 3,
-by choice: the extra time went to validation, the alternative-baseline comparison and the patterns layer).
+answering the Part B prompts. I reviewed every decision and can explain every line. Time spent: about 5–6 hours.
